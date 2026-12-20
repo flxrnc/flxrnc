@@ -1,38 +1,37 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner_dark.gif"><img src="assets/banner_light.gif" alt="Florence: satin ribbons and a crystal prism" width="100%"></picture>
+  <img src="assets/header.gif" alt="Florence: a gilded blackletter wordmark under a night fresco sky of gold stars. Motion films made with coding agents." width="98.5%">
 </p>
 
-<p align="center"><b>I make motion films with coding agents and open-source the tools.</b></p>
+<p align="center">I make motion films with coding agents and open-source the tools.</p>
 
 <p align="center">
-  <a href="https://x.com/flxrnc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill_x_flxrnc_dark.png"><img src="assets/pill_x_flxrnc_light.png" alt="X @flxrnc" width="168"></picture></a>
-  <a href="https://x.com/woodxbt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill_x_woodxbt_dark.png"><img src="assets/pill_x_woodxbt_light.png" alt="X @woodxbt" width="195"></picture></a>
-  <a href="https://www.imflorence.xyz/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill_site_dark.png"><img src="assets/pill_site_light.png" alt="imflorence.xyz" width="231"></picture></a>
-</p>
-
-<br>
-
-<p align="center">
-  <a href="https://github.com/Florencvv/glint"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card_glint_dark.png"><img src="assets/card_glint_light.png" alt="glint: Motion design skill for Claude Code and Codex" width="820"></picture></a>
+  <a href="https://x.com/flxrnc"><img src="assets/link_x.png" alt="X @flxrnc" width="290"></a>&nbsp;<a href="https://imflorence.xyz"><img src="assets/link_site.png" alt="Portfolio: imflorence.xyz" width="290"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Florencvv/unsubscribe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card_unsubscribe_dark.png"><img src="assets/card_unsubscribe_light.png" alt="Unsubscribe: Cancel every AI plan. Free, open-source swaps." width="405"></picture></a>
-  <a href="https://github.com/Florencvv/high-tide"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card_hightide_dark.png"><img src="assets/card_hightide_light.png" alt="High Tide: A porcelain koi leaps over a harbour." width="405"></picture></a>
+  <img src="assets/section.png" alt="Selected work" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://rivergame-kappa.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card_river_dark.png"><img src="assets/card_river_light.png" alt="The Waking River: A tiny elf on a leaf boat. Playable in the browser." width="405"></picture></a>
-  <a href="https://painttheworld.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card_paint_dark.png"><img src="assets/card_paint_light.png" alt="Paint the World: A tiny 3D browser game built with MiniMax M4." width="405"></picture></a>
+  <a href="https://github.com/flxrnc/glint"><img src="assets/featured.png" alt="GLINT: motion design skill for Claude Code and Codex. Install: npx skills add flxrnc/glint" width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://pipcorp.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card_pip_dark.png"><img src="assets/card_pip_light.png" alt="Pip &amp; Co: A playful demo shop built with MiniMax M3.1." width="405"></picture></a>
-  <a href="https://github.com/Florencvv/ryumon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card_ryumon_dark.png"><img src="assets/card_ryumon_light.png" alt="Ryumon: An anime short where every frame is code." width="405"></picture></a>
+  <a href="https://github.com/flxrnc/unsubscribe"><img src="assets/work_unsubscribe.png" alt="I. Unsubscribe: cancel every AI plan. Free, open-source swaps." width="50%"></a><a href="https://github.com/flxrnc/high-tide"><img src="assets/work_hightide.png" alt="II. High Tide: a porcelain koi leaps over a harbour." width="50%"></a>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/strip_dark.gif"><img src="assets/strip_light.gif" alt="two satin ribbons drifting" width="100%"></picture>
+  <a href="https://rivergame-kappa.vercel.app"><img src="assets/work_river.png" alt="III. The Waking River: a tiny elf on a leaf boat. Playable in the browser." width="50%"></a><a href="https://painttheworld.vercel.app"><img src="assets/work_paint.png" alt="IV. Paint the World: a tiny 3D browser game." width="50%"></a>
 </p>
 
-<p align="center"><sub>Every ribbon on this page is rendered in code.</sub></p>
+<p align="center">
+  <a href="https://pipcorp.vercel.app"><img src="assets/work_pip.png" alt="V. Pip &amp; Co: a playful demo shop." width="50%"></a><a href="https://github.com/flxrnc/ryumon"><img src="assets/work_ryumon.png" alt="VI. Ryumon: an anime short where every frame is code." width="50%"></a>
+</p>
+
+<p align="center">
+  <a href="https://x.com/flxrnc"><img src="assets/commissions.png" alt="Commissions: brand films, launch videos and product animations. Open for collaborations, message me on X." width="100%"></a>
+</p>
+
+<p align="center">
+  <img src="assets/footer.png" alt="Florence, MMXXVI" width="100%">
+</p>
